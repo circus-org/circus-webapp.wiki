@@ -1,1 +1,0 @@
-[A deeper look into the Java 8 Date and Time API](http://www.mscharhag.com/java/java-8-date-time-api)
